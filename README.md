@@ -1,6 +1,6 @@
-# Tracen Academy · Umamusume Landing
+# Tracen Academy-Umamusume Landing
 
-Misión M5, Pixel Perfect. Landing page de fans de **Umamusume: Pretty Derby** maquetada con **Tailwind CSS v4** sobre React 19 y Vite. Es responsive de móvil a escritorio, tiene modo oscuro y usa un sistema de diseño propio definido con `@theme`. La lógica es mínima a propósito: el peso de la práctica está en el CSS.
+Misión M5, Pixel Perfect. Landing page de fans de **Umamusume: Pretty Derby** maquetada con **Tailwind CSS v4** sobre React 19 y Vite. Es responsive de móvil a escritorio, tiene modo oscuro y usa un sistema de diseño propio definido con `@theme`.
 
 ## Cómo probarlo
 
@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-Después abre `http://localhost:5173`.
+Despues abre `http://localhost:5173`.
 
 ## Estructura
 
@@ -59,17 +59,17 @@ src/
 
 ## Uso de IA
 
-He usado Claude para crear la estructura del proyecto y generar parte de los componentes a partir del PDF de la unidad.
+He usado Claude para ayudarme a diseñar la estructura y generar parte de los componentes que he utilizado.
 
 Ejemplos de prompts reales:
-- "Quiero que la página sea lo más sencilla posible en tema lógico ya que aquí nos centramos en CSS"
-  La IA dejó solo un `useState` para el botón de modo oscuro y puso los datos en un archivo aparte para pintarlos con `.map()`.
+- "Dame consejos estéticos que combinen con la marca Umamusume"
+  La IA me aconsejó sobre fuentes y paletas de colores que ha definido umamusume con su marca para poder hacerlo lo más estéticamente sólido.
 
-- "Utilizando lo aprendido en el PDF de clase, no te desvíes mucho de lo que hemos realizado en clase"
-  La IA siguió la instalación con `@tailwindcss/vite`, `@theme` y `@custom-variant dark` del temario.
+- "Que pasos debo seguir para configurar tailwind correctamente en mi proyecto"
+  La IA me dio los pasos necesarios para instalar todos los componentes correctamente y como realizar correctamente el repositorio de nuestro.
 
 ## Autopsia
 
-1. En la sección de carreras el texto oro sobre el verde no llegaba a 3:1 de contraste. Lo cambié por una etiqueta con fondo `oro` y texto `tinta`.
+1. Las fuentes se cargan desde Google Fonts. Si no cargan, font-display y font-sans usan la siguiente fuente de la lista sin avisar, así la página se sigue viendo bien.
 
-2. No hay imágenes: el dorsal del hero y las tarjetas están hechas solo con utilidades. Así la página no depende de archivos externos aparte de las fuentes.
+2. No hay imágenes: el dorsal del hero y las tarjetas están hechas solo con utilidades. Así la página no depende de archivos externos aparte de las fuentes, por lo que nos ahorramos problemas con imagenes.
